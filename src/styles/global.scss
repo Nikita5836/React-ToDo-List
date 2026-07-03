@@ -1,0 +1,42 @@
+$primary-color: #3498db;
+$primary-hover: #2980b9;
+$danger-color: #ff7675;
+$danger-hover: #d63031;
+$text-main: #2c3e50;
+$text-muted: #334155;
+$border-color: #e2e8f0;
+$bg-item: #f8fafc;
+
+body {
+	margin: 0;
+	padding: 0;
+	background-color: #f4f7f6;
+	font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	min-height: 100vh;
+}
+
+// Здесь же можно настроить глобальные параметры для ссылок или обнуления (reset)
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+button {
+	background-color: $primary-color;
+	color: white;
+	border: none;
+	padding: 12px 20px;
+	border-radius: 8px;
+	font-size: 16px;
+	font-weight: 600;
+	cursor: pointer;
+	transition: background-color 0.2s ease;
+
+	&:hover {
+		background-color: $primary-hover;
+	}
+}
